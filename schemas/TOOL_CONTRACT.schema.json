@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OMEGA Tool Contract",
+  "type": "object",
+  "required": [
+    "name",
+    "version",
+    "input_schema",
+    "output_schema",
+    "side_effect",
+    "permissions"
+  ],
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "input_schema": {
+      "type": "object"
+    },
+    "output_schema": {
+      "type": "object"
+    },
+    "side_effect": {
+      "enum": [
+        "PURE",
+        "READ",
+        "LOCAL_REVERSIBLE_WRITE",
+        "EXTERNAL_REVERSIBLE_WRITE",
+        "IRREVERSIBLE_OR_HIGH_IMPACT"
+      ]
+    },
+    "permissions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "idempotent": {
+      "type": "boolean"
+    },
+    "reversible": {
+      "type": "boolean"
+    },
+    "rollback_tool": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

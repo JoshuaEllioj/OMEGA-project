@@ -1,0 +1,25 @@
+{
+  "product": "OMEGA",
+  "version": "1.1.0",
+  "release_channel": "pre-beta",
+  "status": "source-preparation",
+  "shipping_surface": [
+    "local desktop shell",
+    "persistent local state",
+    "explicit permission and confirmation boundaries",
+    "versioned capability lifecycle",
+    "correction and rollback paths",
+    "replaceable local model provider boundary"
+  ],
+  "experimental_surface": {
+    "capability_compiler": "controlled replay/oracle experiments only; no general performance claim",
+    "work_insights": "opt-in shadow mode; candidate generation only",
+    "portable_skills": "experimental local assurance flow"
+  },
+  "not_shipping": {
+    "meta_cortex": "research-only; not a product feature"
+  },
+  "public_beta": "coming-soon",
+  "model": "provider-independent architecture with local provider adapters",
+  "language": "English"
+}
